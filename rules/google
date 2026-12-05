@@ -13,8 +13,7 @@
 .goog
 .google
 .googlesource.com
-#.gstatic.cn
-#.gstatic.com
+.gstatic.com
 encrypted-tbn0.gstatic.com
 encrypted-tbn1.gstatic.com
 encrypted-tbn2.gstatic.com
@@ -25,9 +24,6 @@ encrypted-tbn3.gstatic.com
 .googleadservices.com
 .google.co.th
 .googleapis.com
-.googleapis.cn
-#.xn--ngstr-lra8j.com
-#services.googleapis.cn
 play-fe.googleapis.com
 .google.dev
 .gv.com
